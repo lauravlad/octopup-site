@@ -19,10 +19,9 @@ Octopup Studio is the studio behind Laura's apps and websites. This repository i
 |---|---|---|---|
 | Learning | **Therefore**: logic practice | Available | https://lauravlad.github.io/Therefore/ (repo `lauravlad/Therefore`) |
 | Learning | **Understanding Data with Python**: data practice (Python, pandas, statistics, models, interpreting data) | Available | https://pokethedata.com (repo `lauravlad/understanding-data-with-python`; domain at Namecheap) |
-| Learning | **AI Engineer Class**: 7-step self-study course (Python → maths → ML → LLMs → RAG → agents → shipping) with flashcards, quizzes and build tasks on the Fake News Detector | Available | https://octopupstudio.com/ai-engineer/ (lives in this repo at `ai-engineer/index.html`; source copy in a local `AI Engineer Class/` folder) |
 | Swapping | **Swapfume**: perfume swap community | Early access | https://swapfume.com (repo `lauravlad/swapfume`, see its `PROJECT_NOTES.md`) |
 | Organizing time | **Family Chores**: shared household chore organizer | Planned | none yet |
-| Websites | Personal websites for people and small businesses | First project in progress | Contact |
+| Websites | Personal websites for people and small businesses | First project in progress | Own section on the homepage (no card) |
 
 ## Weekly art themes
 
@@ -46,6 +45,8 @@ Since 2026-11-27 the homepage rotates every Friday morning between three art-ins
 Planned only: *"A shared chore organizer for families: assign tasks, set routines, and see who has done what this week."* As of 2026-11-07 there is no code, repository or domain for it. When it starts, the Swapfume setup is a good template: a static site, Supabase for accounts, GitHub Pages and a custom domain, and Capacitor for the phone app.
 
 ## Timeline
+
+- **2026-12-08:** copy rewritten in the first person to read less generic; Approach and process sections removed; AI Engineer Class taken off the site (page, card, screenshot and icon removed; it is still in git history and the local `AI Engineer Class/` folder).
 
 - Class 11 and Class 12 pages were removed from the site; they live in the repos `lauravlad/class-11` and `lauravlad/class-12`.
 - **2026-11-05:** the Swapfume card was changed from "In development / Coming soon" to "Early access", with its real icon and a link to swapfume.com (commit `7a99a33`).
