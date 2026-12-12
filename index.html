@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- THEME: miro · copied to /index.html by scripts/rotate-theme.sh. Edit content here, in all three themes. -->
+<!-- THEME: kandinsky · copied to /index.html by scripts/rotate-theme.sh. Edit content here, in all three themes. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -8,7 +8,7 @@
 <meta name="description" content="Octopup Studio is an independent software studio building thoughtful apps for learning, swapping, and organizing time, including Therefore, Understanding Data with Python and Swapfume, plus websites for people and small businesses.">
 <link rel="canonical" href="https://octopupstudio.com/">
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
-<meta name="theme-color" content="#F6F1E4">
+<meta name="theme-color" content="#F3ECDF">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Octopup Studio"><meta property="og:title" content="Octopup Studio">
 <meta property="og:description" content="Practice tools for logic and data, plus a few other projects."><meta property="og:url" content="https://octopupstudio.com/"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -17,114 +17,122 @@
  {"@type":"WebSite","name":"Octopup Studio","alternateName":"Octopupstudio","url":"https://octopupstudio.com/","publisher":{"@id":"https://octopupstudio.com/#org"}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600,100,1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* MIRÓ WEEK
-   Color theory: the primary triad (red, yellow, blue) plus green, flat and saturated, with black and
-   white for maximum value contrast. Figure–ground proportion does the work: a big calm cream field with
-   small bright "islands" of color, joined by doodled black lines.
+/* KANDINSKY WEEK
+   Color theory: Kandinsky's color–form correspondence (Bauhaus, 1923):
+   yellow = triangle (sharp, active, advancing), red = square (solid, grounded), blue = circle (calm, receding).
+   Warm colors push toward you, so yellow/red mark actions; blue holds calm content.
+   Black ruled lines are the rhythm that connects the shapes.
    Color blocks are translucent so the dandelion behind the page shows through. */
 :root{
-  --ground:#F6F1E4; --ink:#141414; --muted:#454545;
-  --red:#D7261E; --yellow:#F5C518; --blue:#1F4FA8; --green:#2E8B57;
-  --card:rgba(255,255,255,.66); --yellow-a:rgba(245,197,24,.84); --ink-a:rgba(20,20,20,.9);
-  --display:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --ground:#F3ECDF; --ink:#1A1A2E; --muted:#4A4A60; --line:#1A1A2E;
+  --blue:#1F4E9C; --red:#C7362F; --yellow:#F2C230; --violet:#5B3F8C; --green:#2F7D5B; --pink:#E8A0A8;
+  --card:rgba(243,236,223,.62); --blue-a:rgba(31,78,156,.86); --ink-a:rgba(26,26,46,.9);
+  --font:'Jost',system-ui,sans-serif;
   /* dandelion */
-  --dl-style:miro; --dl-opacity:.5; --dl-stroke:rgba(20,20,20,.55); --dl-seed:#141414; --dl-ground:#F6F1E4;
-  --dl-colors:#D7261E,#F5C518,#1F4FA8,#2E8B57;
+  --dl-style:kandinsky; --dl-opacity:.5; --dl-stroke:rgba(26,26,46,.5); --dl-seed:#1A1A2E;
+  --dl-colors:#C7362F,#F2C230,#1F4E9C,#5B3F8C,#E8A0A8;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--ground)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 [id]{scroll-margin-top:20px}
-body{margin:0;background:transparent;color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative}
-h1,h2,h3,h4{font-family:var(--display);font-weight:600;line-height:1.02;margin:0;font-variation-settings:"SOFT" 100,"WONK" 1}
-a{color:inherit} :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
-.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none}.skip:focus{top:12px}
-.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-header{display:flex;justify-content:space-between;align-items:center;height:78px}
-.brand{display:flex;gap:10px;align-items:center;font-family:var(--display);font-weight:600;font-size:1.35rem;text-decoration:none}
-.brand img{width:36px}
-nav{display:flex;gap:4px} nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:999px}
+body{margin:0;background:transparent;color:var(--ink);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-weight:600;line-height:1.02;margin:0;letter-spacing:-.01em}
+a{color:inherit} :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:#fff;padding:10px 16px;text-decoration:none}.skip:focus{top:12px}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+header{display:flex;justify-content:space-between;align-items:center;height:78px;border-bottom:2px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.2rem;text-decoration:none;letter-spacing:.04em;text-transform:uppercase}
+.brand img{width:34px}
+nav{display:flex;gap:2px} nav a{text-decoration:none;font-weight:500;padding:10px 12px}
 nav a:hover{background:var(--yellow)}
-.btn{display:inline-flex;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2.5px solid var(--ink);background:var(--card)}
-.btn.k{background:var(--ink);color:var(--ground)}
-.btns{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:2}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:var(--card)}
+.btn.red{background:var(--red);color:#fff;border-color:var(--red)} .btn.yellow{background:var(--yellow)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
 
 /* Hero */
-.hero{position:relative;padding:60px 0 110px;min-height:620px}
-.hero h1{font-size:clamp(3rem,7vw,5.4rem);max-width:9ch;margin:16px 0 22px;position:relative;z-index:2}
-.hero h1 .r{color:var(--red)}.hero h1 .b{color:var(--blue)}
-.hero p{font-size:1.15rem;color:var(--muted);max-width:40ch;margin:0 0 30px;position:relative;z-index:2}
-.creature{position:absolute;right:-30px;top:30px;width:min(500px,50%);z-index:1;overflow:visible}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:56px 0 72px}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5rem);text-transform:uppercase;margin:14px 0 22px}
+.hero h1 .y{background:var(--yellow);padding:0 .12em}.hero h1 .b{color:var(--blue)}.hero h1 .r{color:var(--red)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:44ch;margin:0 0 28px}
+.comp{width:100%;max-width:520px;justify-self:center;overflow:visible}
 
-/* Apps */
-section{padding:90px 0}
-.head{margin-bottom:40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.head h2{font-size:clamp(2.4rem,5vw,3.8rem)}.head p{flex-basis:100%;margin:0;color:var(--muted)}
-.area{margin-top:56px}.area-head{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:22px}
-.area-head h3{font-size:2rem}.area-head p{margin:0;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px}
-.card{background:var(--card);border:2.5px solid var(--ink);border-radius:38px 52px 34px 58px/48px 36px 56px 40px;padding:26px 24px;display:flex;flex-direction:column;gap:10px;text-decoration:none}
-.card:nth-child(3n+2){border-radius:56px 34px 52px 38px/38px 54px 36px 50px}
-.card:nth-child(3n){border-radius:44px 58px 36px 50px/56px 40px 52px 36px}
-.card svg.ic{width:80px;height:80px}
-.card h4{font-size:1.8rem}.card p{margin:0;color:var(--muted);font-size:.96rem}
-.card .st{font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+/* Sections */
+section{padding:88px 0;border-top:2px solid var(--line)}
+.head{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-bottom:16px}
+.head h2{font-size:clamp(2.2rem,5vw,3.6rem);text-transform:uppercase}
+.head .rule{height:2px;background:var(--line);position:relative}
+.head .rule::after{content:"";position:absolute;right:0;top:-9px;width:20px;height:20px;border-radius:50%;background:var(--blue)}
+.sub{color:var(--muted);margin:0 0 40px}
+.area{margin-top:48px}.area-head{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:18px}
+.area-head h3{font-size:1.6rem;text-transform:uppercase}.area-head p{margin:0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));border-top:2px solid var(--line);border-left:2px solid var(--line)}
+.card{padding:26px 22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;position:relative;overflow:hidden;border-right:2px solid var(--line);border-bottom:2px solid var(--line);background:var(--card)}
+.card svg.ic{width:68px;height:68px}
+.card h4{font-size:1.6rem;text-transform:uppercase}
+.card p{margin:0;color:var(--muted);font-size:.96rem;position:relative}
+.card .st{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
 .card .fine{font-size:.84rem}
-.shot{border:2.5px solid var(--ink);border-radius:26px 18px 30px 16px;overflow:hidden;margin:4px 0}
+.shot{border:2px solid var(--line);overflow:hidden;position:relative;margin:4px 0}
 .shot img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
-.card .go{margin-top:auto;padding-top:6px;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.card .go.off{text-decoration:none;color:var(--muted)}
+.card .go{margin-top:auto;font-weight:600;position:relative}.card .go.off{color:var(--muted)}
+.card .shape{position:absolute;right:-50px;top:-50px;opacity:.14;transition:transform .6s;pointer-events:none}
+.card:hover .shape{transform:rotate(25deg) scale(1.1)}
 
 /* Websites */
-.web{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.blob{background:var(--yellow-a);border-radius:58% 42% 46% 54%/52% 58% 42% 48%;padding:110px 84px 100px;border:2.5px solid var(--ink)}
-.blob h2{font-size:clamp(2.2rem,4.6vw,3.4rem);margin:10px 0 16px}.blob p{margin:0 0 22px}
-.list{list-style:none;padding:0;margin:0;display:grid;gap:18px}
-.list li{display:flex;gap:16px;align-items:center;font-size:1.12rem;font-weight:500}
-.list svg{flex:none;width:34px;height:34px}
+.web{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.disc{aspect-ratio:1;border-radius:50%;background:var(--blue-a);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:14%;position:relative}
+.disc h2{font-size:clamp(1.9rem,3.6vw,2.8rem);text-transform:uppercase;margin:10px 0 14px}
+.disc p{color:#E3EAF7;margin:0}
+.disc .ring{position:absolute;inset:-14px;border:2px solid var(--line);border-radius:50%}
+.incl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.incl li{display:flex;gap:16px;align-items:center;font-size:1.1rem;font-weight:500}
+.incl i{flex:none;width:30px;height:30px}
+.incl li:nth-child(1) i{background:var(--red)}
+.incl li:nth-child(2) i{background:var(--yellow);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.incl li:nth-child(3) i{background:var(--blue);border-radius:50%}
+.incl li:nth-child(4) i{background:var(--violet);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
 
 /* Process */
-.journey{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.wiggle{position:absolute;left:0;right:0;top:34px;width:100%;height:40px;z-index:0}
-.stop{position:relative;z-index:1}
-.stop .n{width:70px;height:70px;border:2.5px solid var(--ink);display:grid;place-items:center;font-family:var(--display);font-size:1.8rem;font-weight:600;margin-bottom:16px}
-.stop:nth-child(2) .n{background:var(--red);color:#fff;border-radius:50%}
-.stop:nth-child(3) .n{background:var(--yellow);border-radius:62% 38% 54% 46%/48% 60% 40% 52%}
-.stop:nth-child(4) .n{background:var(--blue);color:#fff;border-radius:50% 50% 50% 50%/62% 62% 38% 38%}
-.stop:nth-child(5) .n{background:var(--green);color:#fff;border-radius:40% 60% 46% 54%/58% 44% 56% 42%}
-.stop h3{font-size:1.6rem;margin-bottom:6px}.stop p{margin:0;color:var(--muted)}
+.score{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:70px;margin-top:24px}
+.score .staff{position:absolute;top:30px;left:0;right:0;height:2px;background:var(--line);transform-origin:left}
+.note{position:relative}
+.note .n{position:absolute;top:-56px;left:0;width:48px;height:48px;display:grid;place-items:center;font-weight:700;color:#fff}
+.note:nth-child(2) .n{background:var(--red)}
+.note:nth-child(3) .n{background:var(--yellow);color:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:14px}
+.note:nth-child(4) .n{background:var(--blue);border-radius:50%}
+.note:nth-child(5) .n{background:var(--green);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.note h3{font-size:1.4rem;text-transform:uppercase;margin:8px 0 6px}.note p{margin:0;color:var(--muted)}
 
 /* Approach */
-.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.pr{background:var(--card);border:2.5px solid var(--ink);border-radius:46% 54% 42% 58%/30% 34% 66% 70%;padding:48px 34px 56px;text-align:center}
-.pr .sym{width:74px;height:74px;margin:0 auto 12px;display:grid;place-items:center;font-family:var(--display);font-size:2.4rem;color:#fff;border:2.5px solid var(--ink)}
-.pr:nth-child(1) .sym{background:var(--red);border-radius:50%}
-.pr:nth-child(2) .sym{background:var(--blue);border-radius:58% 42% 50% 50%/46% 54% 46% 54%}
-.pr:nth-child(3) .sym{background:var(--green);border-radius:42% 58% 46% 54%/56% 44% 56% 44%}
-.pr .read{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
-.pr h3{font-size:1.7rem;margin-bottom:8px}.pr p{margin:0;color:var(--muted)}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--line)}
+.pr{padding:32px 26px;background:var(--card)}.pr+.pr{border-left:2px solid var(--line)}
+.pr .sym{width:72px;height:72px;display:grid;place-items:center;font-size:2.2rem;font-weight:700;color:#fff;margin-bottom:16px}
+.pr:nth-child(1) .sym{background:var(--red)}
+.pr:nth-child(2) .sym{background:var(--blue);border-radius:50%}
+.pr:nth-child(3) .sym{background:var(--yellow);color:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:22px}
+.pr .read{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.pr h3{font-size:1.4rem;text-transform:uppercase;margin-bottom:8px}.pr p{margin:0;color:var(--muted)}
 
 /* About */
-.about{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.about h2{font-size:clamp(2.4rem,5vw,3.6rem);margin:10px 0 16px}.about p{color:var(--muted)}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.about p{color:var(--muted)}
 .legend{display:flex;gap:12px;flex-wrap:wrap}
-.legend span{background:var(--card);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:.92rem}
+.legend span{border:2px solid var(--line);padding:6px 14px;font-weight:500;background:var(--card)}
 .legend b{color:var(--red)}
 
-.contact{text-align:center}
-.contact .card-c{background:var(--ink-a);color:var(--ground);border-radius:60px 40px 70px 44px/50px 66px 40px 60px;padding:64px 24px}
-.contact h2{font-size:clamp(2.4rem,6vw,4.2rem);max-width:13ch;margin:12px auto 16px}
-.contact p{color:#D9D4C6;margin:0 0 26px}
-.contact .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
-footer{text-align:center;padding:10px 0 44px;color:var(--muted);font-size:.88rem}
+.contact{background:var(--ink-a);color:var(--ground);text-align:center;border:0}
+.contact h2{font-size:clamp(2.2rem,5.5vw,4rem);text-transform:uppercase;margin:12px auto 14px;max-width:16ch}
+.contact p{color:#CFCFDC;margin:0 0 28px}
+.contact .btn{border-color:var(--yellow);background:var(--yellow);color:var(--ink)}
+footer{background:var(--ink-a);color:#B5B5C8;text-align:center;padding:0 0 32px;font-size:.88rem}
 @media (max-width:860px){
-  .creature{position:relative;width:100%;right:auto;top:auto;max-width:420px;display:block;margin:0 auto 10px}
-  .hero{padding:20px 0 60px;min-height:0;display:flex;flex-direction:column}.creature{order:-1}
-  .web,.about,.principles{grid-template-columns:1fr}.blob{padding:56px 32px}
-  .journey{grid-template-columns:1fr 1fr}.wiggle{display:none}
+  .hero,.web,.about{grid-template-columns:1fr}.comp{max-width:360px;order:-1}
+  .principles{grid-template-columns:1fr}.pr+.pr{border-left:0;border-top:2px solid var(--line)}
+  .score{grid-template-columns:1fr 1fr;row-gap:80px}.score .staff{display:none}
   nav a.opt{display:none} section{padding:60px 0}
 }
 .m [data-r]{opacity:0}
@@ -144,17 +152,21 @@ footer{text-align:center;padding:10px 0 44px;color:var(--muted);font-size:.88rem
 .next{margin:clamp(56px,8vw,96px) 0 0;font-size:1.05rem;max-width:60ch}
 @media (max-width:760px){.work{grid-template-columns:1fr}.work:nth-child(even) .work-shot{order:0}}
 
-.works{gap:clamp(72px,10vw,128px);margin-top:24px}
-.work{--c:var(--red)}.work:nth-child(4n+2){--c:var(--yellow)}.work:nth-child(4n+3){--c:var(--blue)}.work:nth-child(4n){--c:var(--green)}
-.work-shot img{border:3px solid var(--ink);border-radius:46px 22px 54px 18px/26px 50px 20px 44px;box-shadow:18px 18px 0 var(--c);transform:rotate(-1.4deg);background:#fff}
-.work:nth-child(even) .work-shot img{transform:rotate(1.4deg);box-shadow:-18px 18px 0 var(--c);border-radius:22px 52px 18px 46px/48px 22px 44px 26px}
-.work-n{width:54px;height:54px;border-radius:50%;background:var(--c);color:var(--ground);display:grid;place-items:center;font:600 1.5rem var(--display);border:3px solid var(--ink)}
-.work:nth-child(4n+2) .work-n{color:var(--ink)}
-.work-text h3{font-size:clamp(2.4rem,4.6vw,3.6rem)}
-.work-kind{font-family:var(--display);font-style:italic;font-size:1.2rem;color:var(--muted)}
+.works{border-top:2px solid var(--line);margin-top:24px}
+.work{padding:clamp(48px,7vw,84px) 0;border-bottom:2px solid var(--line);--c:var(--red)}
+.work:nth-child(3n+2){--c:var(--blue)}.work:nth-child(3n){--c:var(--yellow)}
+.work-shot img{border:2px solid var(--ink);box-shadow:16px 16px 0 var(--c)}
+.work:nth-child(even) .work-shot img{box-shadow:-16px 16px 0 var(--c)}
+.work-n{font-size:clamp(4rem,9vw,7rem);font-weight:700;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--ink);position:relative}
+.work-n::after{content:"";position:absolute;width:26px;height:26px;background:var(--c);right:-34px;top:4px}
+.work:nth-child(3n+2) .work-n::after{border-radius:50%}
+.work:nth-child(3n) .work-n::after{clip-path:polygon(50% 0,100% 100%,0 100%)}
+.work-text h3{font-size:clamp(2rem,4vw,3rem);text-transform:uppercase}
+.work-kind{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600;color:var(--c)}
+.work:nth-child(3n) .work-kind{color:#7A5A00}
 .work-text p{color:var(--muted)}
-.work-go{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--c);text-underline-offset:6px}
-.next{font-family:var(--display);font-size:1.3rem;border-top:3px solid var(--ink);padding-top:20px}
+.work-go{background:var(--ink);color:var(--ground);padding:12px 20px;text-decoration:none}
+.next{border-left:8px solid var(--yellow);padding-left:20px}
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('m');setTimeout(function(){if(!window.__m)document.documentElement.classList.remove('m')},2500)}</script>
 </head>
@@ -167,34 +179,30 @@ footer{text-align:center;padding:10px 0 44px;color:var(--muted);font-size:.88rem
   <nav aria-label="Main"><a href="#apps">Apps</a><a class="opt" href="#websites">Websites</a><a class="opt" href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 <div class="hero">
-  <svg class="creature" viewBox="0 0 560 520" role="img" aria-label="The Octopup drawn as a playful creature with a star and a crescent moon">
-    <g class="star" transform="translate(470 70)"><g stroke="#141414" stroke-width="5" stroke-linecap="round"><path d="M-34 0 H34"/><path d="M0 -34 V34"/><path d="M-24 -24 L24 24"/><path d="M-24 24 L24 -24"/></g></g>
-    <path class="moon" d="M90 60 a46 46 0 1 0 40 76 a36 36 0 1 1 -40 -76z" fill="#141414"/>
-    <circle class="sun" cx="96" cy="380" r="30" fill="#D7261E"/>
-    <g class="body">
-      <path d="M186 116 C150 116 132 170 150 214" fill="#141414"/><path d="M374 116 C410 116 428 170 410 214" fill="#141414"/>
-      <ellipse cx="280" cy="180" rx="118" ry="104" fill="#F6F1E4" stroke="#141414" stroke-width="5"/>
-      <circle cx="238" cy="166" r="22" fill="#F5C518" stroke="#141414" stroke-width="5"/><circle cx="238" cy="166" r="7" fill="#141414"/>
-      <circle cx="322" cy="166" r="16" fill="#D7261E"/>
-      <path d="M262 220 q18 14 36 0" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
-      <circle cx="280" cy="196" r="7" fill="#1F4FA8"/>
+  <div>
+    <h1 data-r>Practice tools for <span class="b">logic</span> and <span class="r">data</span>.</h1>
+    <p data-r>I teach philosophy, and I build the apps my students use to practice logic. Octopup Studio is where they live, along with a few other projects: a perfume-swapping community, a chore planner in the works, and websites for people and small businesses.</p>
+    <div class="btns" data-r><a class="btn red" href="#apps">See the apps</a><a class="btn" href="#websites">Need a website?</a></div>
+  </div>
+  <svg class="comp" viewBox="0 0 500 500" role="img" aria-label="The Octopup rebuilt from circles, lines and triangles">
+    <g class="lines" stroke="#1A1A2E" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M40 420 L460 120"/><path d="M60 140 L440 440"/><path d="M250 250 L250 470"/>
+      <path d="M250 300 C200 320 160 340 140 380"/><path d="M250 300 C300 320 340 340 360 380"/>
+      <path d="M140 390 C120 420 100 430 96 462"/><path d="M140 390 C150 420 170 432 172 462"/>
+      <path d="M360 390 C350 420 330 432 328 462"/><path d="M360 390 C380 420 400 430 404 462"/>
     </g>
-    <g class="arms" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round">
-      <path d="M232 276 C210 320 180 330 170 380 C164 410 190 420 196 396"/><path d="M262 284 C258 340 236 380 250 430 C258 456 282 446 270 428"/>
-      <path d="M298 284 C306 340 332 370 318 430 C312 456 336 462 340 440"/><path d="M328 276 C360 310 390 320 400 370 C406 402 382 410 378 390"/>
-    </g>
-    <circle cx="170" cy="380" r="10" fill="#1F4FA8"/><circle cx="270" cy="428" r="10" fill="#2E8B57"/><circle cx="340" cy="440" r="10" fill="#D7261E"/><circle cx="378" cy="390" r="10" fill="#F5C518" stroke="#141414" stroke-width="3"/>
-    <path class="doodle" d="M440 300 C470 270 500 330 530 300 S560 250 520 230" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
-    <circle class="ring" cx="470" cy="440" r="26" fill="none" stroke="#1F4FA8" stroke-width="8"/>
+    <g class="orbit"><circle cx="250" cy="170" r="118" fill="#1F4E9C"/><circle cx="250" cy="170" r="86" fill="#5B3F8C"/><circle cx="250" cy="170" r="58" fill="#E8A0A8"/><circle cx="250" cy="170" r="30" fill="#1A1A2E"/></g>
+    <path class="tri" d="M70 60 L150 200 L-10 200Z" fill="#F2C230" stroke="#1A1A2E" stroke-width="3"/>
+    <rect class="sq" x="378" y="38" width="80" height="80" fill="#C7362F" stroke="#1A1A2E" stroke-width="3"/>
+    <g class="nodes"><circle cx="250" cy="300" r="14" fill="#C7362F"/><circle cx="140" cy="385" r="14" fill="#C7362F"/><circle cx="360" cy="385" r="14" fill="#C7362F"/></g>
+    <g fill="#1A1A2E"><rect x="400" y="300" width="14" height="14"/><rect x="428" y="300" width="14" height="14" fill="#F2C230"/><rect x="414" y="314" width="14" height="14"/><rect x="442" y="314" width="14" height="14" fill="#1F4E9C"/></g>
+    <circle class="dot" cx="70" cy="300" r="18" fill="none" stroke="#1A1A2E" stroke-width="3"/>
   </svg>
-  <h1 data-r>Practice tools for <span class="r">logic</span> and <span class="b">data</span>.</h1>
-  <p data-r>I teach philosophy, and I build the apps my students use to practice logic. Octopup Studio is where they live, along with a few other projects: a perfume-swapping community, a chore planner in the works, and websites for people and small businesses.</p>
-  <div class="btns" data-r><a class="btn k" href="#apps">See the apps</a><a class="btn" href="#websites">Need a website?</a></div>
 </div>
 </div>
 
 <section id="apps"><div class="wrap">
-  <div class="head" data-r><h2>Apps</h2><svg width="56" height="56" viewBox="-34 -34 68 68" aria-hidden="true"><g stroke="#D7261E" stroke-width="5" stroke-linecap="round"><path d="M-26 0 H26"/><path d="M0 -26 V26"/><path d="M-18 -18 L18 18"/><path d="M-18 18 L18 -18"/></g></svg></div>
+  <div class="head" data-r><h2>Apps</h2><div class="rule"></div></div>
 <ol class="works">
   <li class="work" data-r>
     <a class="work-shot" href="https://lauravlad.github.io/Therefore/" tabindex="-1" aria-hidden="true"><img src="/shots/therefore.jpg" alt="Therefore's lesson list: intro to logic, sentential logic and predicate logic" width="800" height="499" loading="lazy" decoding="async"></a>
@@ -250,61 +258,56 @@ footer{text-align:center;padding:10px 0 44px;color:var(--muted);font-size:.88rem
 <p class="next" data-r><strong>Next:</strong> Family Chores, a shared chore organizer that helps families assign tasks, set routines, and see who has done what this week. It’s in planning now.</p>
 </div></section>
 
-<section id="websites" style="padding-top:20px"><div class="wrap web">
-  <div class="blob" data-r><p class="eyebrow">Websites</p><h2>I also build websites.</h2><p>For people and small businesses: your work, your story, and how to reach you. The first one is being built now.</p><a class="btn k" href="mailto:hello@octopupstudio.com?subject=Website%20quote">Ask for a quote</a></div>
-  <ul class="list" data-r>
-    <li><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="#D7261E" stroke="#141414" stroke-width="2.5"/></svg>A draft to try on your phone first</li>
-    <li><svg viewBox="-17 -17 34 34" aria-hidden="true"><g stroke="#141414" stroke-width="3" stroke-linecap="round"><path d="M-13 0 H13"/><path d="M0 -13 V13"/><path d="M-9 -9 L9 9"/><path d="M-9 9 L9 -9"/></g></svg>Built by hand, fast and accessible</li>
-    <li><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="15" cy="17" r="13" fill="#1F4FA8"/><circle cx="21" cy="13" r="11" fill="#F6F1E4"/></svg>On your own domain</li>
-    <li><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M4 18 C8 6 26 4 30 14 C34 26 18 32 10 28 C4 25 3 22 4 18Z" fill="#2E8B57" stroke="#141414" stroke-width="2.5"/></svg>Simple to update yourself</li>
-  </ul>
-</div></section>
-
-
-
-<section id="about"><div class="wrap about">
+<section id="websites"><div class="wrap web">
+  <div class="disc" data-r><div class="ring"></div><p class="eyebrow" style="color:var(--yellow)">Websites</p><h2>I also build websites.</h2><p>For people and small businesses: your work, your story, and how to reach you. The first one is being built now.</p></div>
   <div data-r>
-    <p class="eyebrow">The studio</p><h2>About</h2>
-    <p>I teach symbolic logic. Octopup Studio started as the practice apps I made for my own students, and it has grown to include a few other things I wanted to exist. None of the logic apps need an account, and your progress stays on your own device.</p>
-    <p>The name comes from the emblem, <strong>a puppy with octopus arms</strong>: approachable, curious, and able to handle many things at once. Look closely and it is also a piece of logic. Its arms branch like a decision tree, its face is the “because” sign <strong>∵</strong>, and the first three branching points form the “therefore” sign <strong>∴</strong>.</p>
-    <div class="legend"><span><b>∵</b> because: the face</span><span><b>∴</b> therefore: the branches</span></div>
+    <ul class="incl"><li><i></i>A draft to try on your phone first</li><li><i></i>Built by hand, fast and accessible</li><li><i></i>On your own domain</li><li><i></i>Simple to update yourself</li></ul>
+    <p style="margin-top:22px"><a class="btn yellow" href="mailto:hello@octopupstudio.com?subject=Website%20quote">Ask for a quote →</a></p>
   </div>
-  <svg data-r viewBox="0 0 120 120" style="width:min(260px,60vw);justify-self:center" aria-hidden="true"><g fill="none" stroke="#141414" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="38" r="23" fill="#F6F1E4"/><path d="M60 61 L60 70"/><path d="M60 74 C52 78 42 80 36 87"/><path d="M60 74 C68 78 78 80 84 87"/><path d="M36 91 C30 98 24 100 22 108 C21 112 26 113 27 109"/><path d="M36 91 C40 98 46 101 46 108 C46 112 42 113 41 110"/><path d="M84 91 C80 98 74 101 74 108 C74 112 78 113 79 110"/><path d="M84 91 C90 98 96 100 98 108 C99 112 94 113 93 109"/></g><path d="M42 21 C27 21 21 44 28 55 C34 62 43 55 43 44 Z" fill="#141414"/><path d="M78 21 C93 21 99 44 92 55 C86 62 77 55 77 44 Z" fill="#141414"/><circle cx="51.5" cy="35" r="3.5" fill="#1F4FA8"/><circle cx="68.5" cy="35" r="3.5" fill="#2E8B57"/><circle cx="60" cy="46" r="3.5" fill="#D7261E"/><circle cx="60" cy="73" r="5.2" fill="#D7261E"/><circle cx="36" cy="89" r="5.2" fill="#F5C518" stroke="#141414" stroke-width="1.5"/><circle cx="84" cy="89" r="5.2" fill="#1F4FA8"/></svg>
 </div></section>
 
-<section id="contact" class="contact"><div class="wrap"><div class="card-c" data-r>
+
+
+<section id="about"><div class="wrap">
+  <div class="head" data-r><h2>About</h2><div class="rule"></div></div>
+  <div class="about">
+    <div data-r>
+      <p>I teach symbolic logic. Octopup Studio started as the practice apps I made for my own students, and it has grown to include a few other things I wanted to exist. None of the logic apps need an account, and your progress stays on your own device.</p>
+      <p>The name comes from the emblem, <strong>a puppy with octopus arms</strong>: approachable, curious, and able to handle many things at once. Look closely and it is also a piece of logic. Its arms branch like a decision tree, its face is the “because” sign <strong>∵</strong>, and the first three branching points form the “therefore” sign <strong>∴</strong>.</p>
+      <div class="legend"><span><b>∵</b> because: the face</span><span><b>∴</b> therefore: the branches</span></div>
+    </div>
+    <svg data-r viewBox="0 0 120 120" style="width:min(260px,60vw);justify-self:center" aria-hidden="true"><rect x="8" y="8" width="104" height="104" fill="none" stroke="#1A1A2E" stroke-width="1.5"/><g fill="none" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round"><path d="M60 61 L60 70"/><path d="M60 74 L36 87"/><path d="M60 74 L84 87"/><path d="M36 91 L24 108"/><path d="M36 91 L46 108"/><path d="M84 91 L74 108"/><path d="M84 91 L96 108"/></g><circle cx="60" cy="38" r="23" fill="#1F4E9C"/><path d="M30 22 L44 22 L37 56Z" fill="#F2C230"/><path d="M90 22 L76 22 L83 56Z" fill="#F2C230"/><rect x="48" y="31" width="7" height="7" fill="#F3ECDF"/><rect x="65" y="31" width="7" height="7" fill="#F3ECDF"/><circle cx="60" cy="46" r="3.5" fill="#C7362F"/><circle cx="60" cy="73" r="5.2" fill="#C7362F"/><circle cx="36" cy="89" r="5.2" fill="#C7362F"/><circle cx="84" cy="89" r="5.2" fill="#C7362F"/></svg>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap" data-r>
   <p class="eyebrow" style="color:var(--yellow)">Contact</p><h2>Say hello.</h2>
   <p>Questions, support, or a website you’d like built: write to me.</p>
   <a class="btn" href="mailto:hello@octopupstudio.com">hello@octopupstudio.com</a>
-</div></div></section>
+</div></section>
 </main>
 <footer>© 2026 Octopup Studio · octopupstudio.com</footer>
 
 <script src="/assets/dandelion.js" defer></script>
 <script type="module">
-import { animate, inView } from "https://cdn.jsdelivr.net/npm/motion@11.18.2/+esm";
+import { animate, inView, stagger } from "https://cdn.jsdelivr.net/npm/motion@11.18.2/+esm";
 if (document.documentElement.classList.contains('m')) {
   window.__m = true;
-  const box = (sel) => document.querySelectorAll(sel).forEach(el => { el.style.transformBox = 'fill-box'; el.style.transformOrigin = 'center'; });
-  box('.creature .star, .creature .moon, .creature .sun, .creature .ring, .creature .body');
-  // A gentle, wobbly float: nothing moves in a straight line, like shapes drifting in water
-  animate('.creature .body', { y: [0, -10, 0], rotate: [-1.5, 1.5, -1.5] }, { duration: 6, repeat: Infinity, ease: 'easeInOut' });
-  animate('.creature .star', { rotate: [0, 360] }, { duration: 24, repeat: Infinity, ease: 'linear' });
-  animate('.creature .moon', { y: [0, 12, 0], rotate: [0, -10, 0] }, { duration: 8, repeat: Infinity, ease: 'easeInOut' });
-  animate('.creature .sun', { x: [0, 14, 0], y: [0, -8, 0] }, { duration: 7, repeat: Infinity, ease: 'easeInOut' });
-  animate('.creature .ring', { scale: [1, 1.15, 1] }, { duration: 5, repeat: Infinity, ease: 'easeInOut' });
-  document.querySelectorAll('.creature .arms path, .creature .doodle, .wiggle path').forEach((p, i) => { const L = p.getTotalLength(); p.style.strokeDasharray = L;
-    p.animate([{ strokeDashoffset: L }, { strokeDashoffset: 0 }], { duration: 1200, delay: 300 + i * 160, easing: 'ease-out', fill: 'both' }); });
-  const arms = document.querySelector('.creature .arms'); arms.style.transformBox = 'fill-box'; arms.style.transformOrigin = '50% 0';
-  animate(arms, { skewX: [-3, 3, -3] }, { duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 1.5 });
-  inView('[data-r]', (e) => { const el = e instanceof Element ? e : e.target; animate(el, { opacity: [0, 1], y: [40, 0], rotate: [-2, 0] }, { type: 'spring', stiffness: 180, damping: 13 }); }, { margin: '0px 0px -10% 0px' });
-  document.querySelectorAll('.card').forEach(c => {
-    c.addEventListener('pointerenter', () => animate(c, { rotate: [0, -1.5, 1, 0], y: -6 }, { duration: 0.6 }));
-    c.addEventListener('pointerleave', () => animate(c, { y: 0 }, { type: 'spring', stiffness: 300, damping: 15 }));
-  });
-  document.querySelector('.blob').animate([
-    { borderRadius: '58% 42% 46% 54%/52% 58% 42% 48%' }, { borderRadius: '44% 56% 58% 42%/46% 42% 58% 54%' }, { borderRadius: '58% 42% 46% 54%/52% 58% 42% 48%' }
-  ], { duration: 9000, iterations: Infinity, easing: 'ease-in-out' });
+  // Movement as rhythm: lines draw like a melody, shapes enter on the beat, then keep a slow tempo
+  document.querySelectorAll('.comp .lines path').forEach((p, i) => { const L = p.getTotalLength(); p.style.strokeDasharray = L;
+    p.animate([{ strokeDashoffset: L }, { strokeDashoffset: 0 }], { duration: 900, delay: 200 + i * 110, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'both' }); });
+  document.querySelectorAll('.comp .orbit circle, .comp .tri, .comp .sq, .comp .nodes circle, .comp .dot').forEach(el => { el.style.transformBox = 'fill-box'; el.style.transformOrigin = 'center'; });
+  animate('.comp .orbit circle', { scale: [0, 1] }, { delay: stagger(0.12, { from: 'last' }), type: 'spring', stiffness: 160, damping: 14 });
+  animate('.comp .tri', { rotate: [-90, 0], opacity: [0, 1] }, { delay: 0.6, type: 'spring', stiffness: 120, damping: 12 });
+  animate('.comp .sq', { rotate: [45, 0], opacity: [0, 1] }, { delay: 0.75, type: 'spring', stiffness: 120, damping: 12 });
+  animate('.comp .nodes circle', { scale: [0, 1] }, { delay: stagger(0.15, { startDelay: 1.3 }), type: 'spring', stiffness: 500, damping: 12 });
+  document.querySelectorAll('.comp .orbit circle').forEach((c, i) => c.animate([{ transform: 'scale(1)' }, { transform: `scale(${1 + (i + 1) * 0.025})` }, { transform: 'scale(1)' }], { duration: 3200 + i * 500, delay: 1800, iterations: Infinity, easing: 'ease-in-out' }));
+  animate('.comp .tri', { rotate: [0, 8, 0] }, { duration: 6, delay: 2, repeat: Infinity, ease: 'easeInOut' });
+  animate('.comp .sq', { rotate: [0, -10, 0] }, { duration: 7, delay: 2, repeat: Infinity, ease: 'easeInOut' });
+  animate('.comp .dot', { x: [0, 30, 0, -30, 0], y: [0, -30, -60, -30, 0] }, { duration: 10, repeat: Infinity, ease: 'linear' });
+  inView('[data-r]', (e) => { const el = e instanceof Element ? e : e.target; animate(el, { opacity: [0, 1], x: [-24, 0] }, { duration: 0.6, ease: [0.65, 0, 0.35, 1] }); }, { margin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.card').forEach(c => { const ic = c.querySelector('.ic');
+    c.addEventListener('pointerenter', () => animate(ic, { rotate: [0, -8, 6, 0] }, { duration: 0.6 })); });
 }
 </script>
 </body>
